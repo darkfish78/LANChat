@@ -1,0 +1,503 @@
+/* LANChat design tokens - WeChat-like desktop IM style */
+
+QWidget {
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    font-size: 13px;
+    color: #1F2329;
+}
+
+QMainWindow {
+    background: #F5F6F8;
+}
+
+/* ---------- 左侧导航 ---------- */
+#navBar {
+    background: #2E3238;
+    border: none;
+}
+
+#navBar QPushButton {
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    padding: 0;
+    min-height: 0;
+}
+
+#navBar QPushButton:hover {
+    background: rgba(255, 255, 255, 10%);
+}
+
+#navBar QPushButton:pressed {
+    background: rgba(255, 255, 255, 16%);
+}
+
+#navBar QPushButton:checked {
+    background: #07C160;
+}
+
+#navBar QPushButton:focus {
+    border: 2px solid #95EC69;
+}
+
+#navBadge {
+    background: #FA5151;
+    color: #FFFFFF;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* ---------- 中间列表 ---------- */
+#peerPane {
+    background: #FFFFFF;
+    border-right: 1px solid #E5E6E8;
+}
+
+#searchBar {
+    background: #FFFFFF;
+    border-bottom: 1px solid #F0F1F3;
+}
+
+#tabBar {
+    background: #FFFFFF;
+    border-bottom: 1px solid #F0F1F3;
+}
+
+#tabButton {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    padding: 8px 2px 10px 2px;
+    min-height: 0;
+    color: #646A73;
+    font-size: 13px;
+}
+
+#tabButton:hover {
+    background: transparent;
+    color: #1F2329;
+}
+
+#tabButton:checked {
+    background: transparent;
+    border-bottom: 2px solid #07C160;
+    color: #07C160;
+    font-weight: 600;
+}
+
+#mainList {
+    background: #FFFFFF;
+    border: none;
+    outline: none;
+}
+
+#mainList::item {
+    border: none;
+    border-radius: 0;
+}
+
+#mainList::item:selected {
+    background: #E8EAED;
+}
+
+#listName {
+    color: #1F2329;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#listTime {
+    color: #9A9FA6;
+    font-size: 11px;
+}
+
+#listSummary {
+    color: #8A9099;
+    font-size: 12px;
+}
+
+#unreadBadge {
+    background: #FA5151;
+    color: #FFFFFF;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* ---------- 聊天区 ---------- */
+#chatPane {
+    background: #F5F6F8;
+}
+
+#chatHeader {
+    background: #FFFFFF;
+    border-bottom: 1px solid #E5E6E8;
+}
+
+#sectionTitle {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#subtle {
+    color: #8A9099;
+    font-size: 12px;
+}
+
+#msgList {
+    background: #F5F6F8;
+    border: none;
+    outline: none;
+}
+
+#timeDivider {
+    color: #A5A9B0;
+    font-size: 11px;
+    background: transparent;
+}
+
+#senderName {
+    color: #8A9099;
+    font-size: 11px;
+}
+
+#systemTip {
+    background: rgba(0, 0, 0, 6%);
+    color: #8A9099;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+#sendFailed {
+    color: #FA5151;
+    font-size: 11px;
+}
+
+/* 消息送达状态：发送中 / 已送达 / 失败可重试 */
+#deliveryState {
+    color: #8A9099;
+    font-size: 11px;
+}
+#deliverySending {
+    color: #8A9099;
+    font-size: 11px;
+}
+#deliveryDone {
+    color: #07C160;
+    font-size: 11px;
+}
+#deliveryFailed {
+    color: #FA5151;
+    font-size: 11px;
+    text-decoration: underline;
+}
+
+#bubbleSelf {
+    background: #95EC69;
+    color: #1F2329;
+    border-radius: 6px;
+    padding: 9px 12px;
+}
+
+#bubbleOther {
+    background: #FFFFFF;
+    color: #1F2329;
+    border: 1px solid #E5E6E8;
+    border-radius: 6px;
+    padding: 9px 12px;
+}
+
+#bubbleAvatar, #avatar {
+    border-radius: 4px;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    qproperty-alignment: AlignCenter;
+}
+
+#imageBubble {
+    border: 1px solid #E5E6E8;
+    border-radius: 6px;
+    background: #FFFFFF;
+    padding: 2px;
+}
+
+QFrame#fileCard {
+    background: #FFFFFF;
+    border: 1px solid #E5E6E8;
+    border-radius: 8px;
+}
+
+#fileName {
+    color: #1F2329;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#fileMeta {
+    color: #8A9099;
+    font-size: 11px;
+}
+
+#fileDone {
+    color: #07C160;
+    font-size: 11px;
+}
+
+QProgressBar#fileProgress {
+    background: #EDEEF0;
+    border: none;
+    border-radius: 3px;
+    height: 6px;
+    text-align: center;
+}
+
+QProgressBar#fileProgress::chunk {
+    background: #07C160;
+    border-radius: 3px;
+}
+
+#onlineDot {
+    border-radius: 4px;
+    background: #2EA121;
+    min-width: 8px;
+    max-width: 8px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+#offlineDot {
+    border-radius: 4px;
+    background: #C8CCD1;
+    min-width: 8px;
+    max-width: 8px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+/* 房间口令不匹配：用琥珀色 + 文字，不只靠颜色传达 */
+#warnDot {
+    border-radius: 4px;
+    background: #FF9F0A;
+    min-width: 8px;
+    max-width: 8px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+#sectionTitle {
+    color: #8A9099;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+#sectionCount {
+    color: #B0B5BC;
+    font-size: 11px;
+}
+
+#stateOnline {
+    color: #2EA121;
+    font-size: 10px;
+}
+
+#stateOffline {
+    color: #9A9FA6;
+    font-size: 10px;
+}
+
+#stateWarn {
+    color: #D98300;
+    font-size: 10px;
+}
+
+/* 忙碌 / 离开状态：红 / 琥珀双通道 */
+#busyDot {
+    border-radius: 4px;
+    background: #FA5151;
+    min-width: 8px;
+    max-width: 8px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+#awayDot {
+    border-radius: 4px;
+    background: #FF9F0A;
+    min-width: 8px;
+    max-width: 8px;
+    min-height: 8px;
+    max-height: 8px;
+}
+
+#stateBusy {
+    color: #FA5151;
+    font-size: 10px;
+}
+
+#stateAway {
+    color: #D98300;
+    font-size: 10px;
+}
+
+/* ---------- 我的资料卡 ---------- */
+#profileAvatar {
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 26px;
+    font-weight: 500;
+    qproperty-alignment: AlignCenter;
+}
+
+#profileName {
+    color: #1F2329;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+#profilePresence {
+    color: #07C160;
+    font-size: 12px;
+}
+
+#profileInfoBox {
+    background: #F5F6F8;
+    border-radius: 6px;
+}
+
+#profileReadonly {
+    color: #646A73;
+    font-size: 12px;
+}
+
+/* ---------- 输入区 ---------- */
+#composer {
+    background: #FFFFFF;
+    border-top: 1px solid #E5E6E8;
+}
+
+#toolButton {
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 4px;
+    min-width: 30px;
+    min-height: 30px;
+}
+
+#toolButton:hover {
+    background: #F0F1F3;
+}
+
+#toolButton:pressed {
+    background: #E5E6E8;
+}
+
+#editor {
+    background: transparent;
+    border: none;
+    padding: 2px 4px;
+    selection-background-color: #07C160;
+}
+
+#editor:focus {
+    border: none;
+}
+
+/* ---------- 通用控件 ---------- */
+QPushButton {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 6px;
+    min-height: 28px;
+}
+
+QPushButton:hover {
+    background: rgba(7, 193, 96, 8%);
+}
+
+QPushButton:pressed {
+    background: rgba(7, 193, 96, 14%);
+}
+
+QPushButton:focus {
+    border: 2px solid #07C160;
+    outline: none;
+}
+
+QPushButton:disabled {
+    color: #A5A9B0;
+}
+
+#primaryButton {
+    background: #1E7E34;
+    color: #FFFFFF;
+    border-radius: 6px;
+    padding: 6px 22px;
+    min-width: 76px;
+    font-weight: 500;
+}
+
+#primaryButton:hover {
+    background: #176B2B;
+}
+
+#primaryButton:pressed {
+    background: #125822;
+}
+
+#primaryButton:focus {
+    border: 2px solid #07C160;
+}
+
+#primaryButton:disabled {
+    background: #E5E6E8;
+    color: #A5A9B0;
+}
+
+QLineEdit {
+    background: #F5F6F8;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 6px 10px;
+    min-height: 28px;
+    selection-background-color: #07C160;
+}
+
+QLineEdit:focus {
+    border: 1px solid #07C160;
+    background: #FFFFFF;
+}
+
+QStatusBar {
+    background: #FFFFFF;
+    border-top: 1px solid #E5E6E8;
+    color: #8A9099;
+    font-size: 12px;
+}
+
+QScrollBar:vertical {
+    width: 8px;
+    background: transparent;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: rgba(0, 0, 0, 12%);
+    border-radius: 4px;
+    min-height: 48px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: rgba(0, 0, 0, 22%);
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+    width: 0;
+}

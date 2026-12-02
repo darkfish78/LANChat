@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>theme.qss</file>
+        <file alias="Icons/chat.png">Icons/chat.png</file>
+        <file alias="Icons/contact.png">Icons/contact.png</file>
+        <file alias="Icons/settings.png">Icons/settings.png</file>
+        <file alias="Icons/search.png">Icons/search.png</file>
+        <file alias="Icons/search_close.png">Icons/search_close.png</file>
+        <file alias="Icons/file.png">Icons/file.png</file>
+        <file alias="Icons/picture.png">Icons/picture.png</file>
+        <file alias="Icons/emoji.png">Icons/emoji.png</file>
+        <file alias="Icons/sendMsg.png">Icons/sendMsg.png</file>
+        <file alias="Icons/group_chat.png">Icons/group_chat.png</file>
+        <file alias="Icons/default_head_icon.png">Icons/default_head_icon.png</file>
+    </qresource>
+</RCC>

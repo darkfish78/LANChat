@@ -1,0 +1,41 @@
+# Qt / qmake 生成文件
+Makefile
+Makefile.*
+*.pro.user
+.qmake.stash
+moc_*.cpp
+qrc_*.cpp
+object_script.*
+*.o
+*.obj
+
+# 编译输出目录
+release/
+debug/
+build/
+out/
+
+# 可执行文件与安装包产物
+*.exe
+*.dll
+*.lib
+*.a
+*.exp
+*.pdb
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 用户数据（聊天记录与接收文件，含隐私，禁止上传）
+messages.db
+*.db
+RecvFiles/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
